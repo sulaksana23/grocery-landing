@@ -1,0 +1,30 @@
+@import 'tailwindcss' source(none);
+@source '../index.html';
+@source '../js';
+
+@font-face { font-family: 'Bowlby One'; src: url(../fonts/bowlby-one.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Figtree; src: url(../fonts/figtree.woff2) format('woff2'); font-weight: 300 900; font-display: swap; }
+
+@theme {
+  --font-sans: Figtree, system-ui, sans-serif;
+  --font-head: 'Bowlby One', 'Arial Black', sans-serif;
+  --color-lime: #c8f04b;
+  --color-leaf: #0f3d1e;
+  --color-brand: #d9301a;
+  --color-brand-dark: #b52512;
+  --color-sun: #ffdf2e;
+  --color-rose: #ffa9cf;
+  --color-sky: #86d8ff;
+}
+
+@layer base {
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; scroll-padding-top: 112px; }
+  @media (min-width: 64rem) { html { scroll-padding-top: 64px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { overflow-x: clip; }
+  h1, h2 { font-family: var(--font-head); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+  h3 { font-weight: 700; line-height: 1.25; }
+  th { font-weight: inherit; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+}

@@ -1,6 +1,6 @@
 # Grocery store landing page
 
-A bright one-page website for a neighbourhood grocery store, designed like a supermarket flyer. Plain HTML, CSS and JavaScript, with no build step.
+A bright one-page website for a neighbourhood grocery store, designed like a supermarket flyer. Plain HTML and JavaScript styled with Tailwind CSS. The built stylesheet is committed, so opening the page needs no build.
 
 ![Home page on a computer](docs/images/home.png)
 
@@ -63,7 +63,7 @@ All four diagrams can be edited in [draw.io](https://app.diagrams.net) with [gro
 
 ## Open it
 
-Download the project and open `index.html` in a browser.
+Download the project and open `index.html` in a browser. After changing classes, run `npm install` once and then `npm run build` to rebuild the stylesheet.
 
 ## Change the content
 
@@ -81,7 +81,8 @@ Upload the whole folder to any web hosting, including PHP hosting. Nothing needs
 | Path | What it holds |
 | --- | --- |
 | `index.html` | Page structure and drawings |
-| `css/styles.css` | Colours, type and layout |
+| `src/styles.css` | Tailwind theme and base styles |
+| `css/styles.css` | Built stylesheet, committed so the page needs no build to run |
 | `js/config.js` | Shop details, products and prices |
 | `js/app.js` | Builds the offers, departments, hours and map |
 | `docs/` | Screenshots and draw.io diagrams |
@@ -91,4 +92,4 @@ The drawings were made for this project. No photos or brand material are used.
 
 ## Licence
 
-Copyright © 2026 the repository owner. All rights reserved.
+[MIT](LICENSE) for the code and drawings. The fonts keep their SIL Open Font License.
